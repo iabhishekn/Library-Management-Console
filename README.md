@@ -37,25 +37,24 @@ Fine summary and total outstanding fines
 
 Data saved automatically using serialized files (persistence)
 
-📁 Folder Structure
+
+## 📁 Folder Structure
+
+```
 Library-Management-Console/
-│
 ├── src/
 │   ├── Main.java
 │   ├── Library.java
 │   ├── Book.java
 │   ├── User.java
 │   └── Transaction.java
-│
-├── data/                   # Automatically created at runtime
+├── data/                   # Created automatically at runtime
 │   ├── books.dat
 │   ├── users.dat
 │   └── txns.dat
-│
 ├── screenshots/            # Project screenshots
-│
-├── .gitignore
-└── README.md
+└── .gitignore
+```
 
 🚀 How to Run
 Compile
