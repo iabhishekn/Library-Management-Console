@@ -1,0 +1,13 @@
+# Ignore compiled class files
+/out/
+*.class
+
+# Ignore generated data files
+/data/*.dat
+
+# VS Code settings
+.vscode/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
